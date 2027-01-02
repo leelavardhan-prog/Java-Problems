@@ -1,0 +1,6 @@
+class Codechef {
+    public static void main(String[] args) {
+        int speed = __ ; // Assign a valid int value
+        System.out.println("Car Speed: " + speed);
+    }
+}
